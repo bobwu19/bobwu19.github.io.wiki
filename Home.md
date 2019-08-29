@@ -1,4 +1,8 @@
 Useful Pages:
 
+**How HTML and CSS work together:**
 https://medium.com/@blondiebytes/how-to-create-interactive-websites-with-javascript-627a6d998fed
+
+**A CSS Guide:**
+https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps
 
