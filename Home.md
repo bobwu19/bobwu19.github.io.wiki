@@ -1,6 +1,6 @@
 # **Useful Pages**
 
-_Deep's website that was created through GitHub.io:_
+**__Deep's website that was created through GitHub.io:__**
 https://deeplydiligent.github.io/index.html#contact
 
 **How HTML and CSS work together:**
