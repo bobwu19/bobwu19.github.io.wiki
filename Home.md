@@ -1,5 +1,8 @@
 # **Useful Pages**
 
+_Deep's website that was created through GitHub.io:_
+https://deeplydiligent.github.io/index.html#contact
+
 **How HTML and CSS work together:**
 https://medium.com/@blondiebytes/how-to-create-interactive-websites-with-javascript-627a6d998fed
 
