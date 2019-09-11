@@ -11,3 +11,8 @@ https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps
 
 **An Open Source CSS stylesheet**
 https://getbootstrap.com/
+
+Make sure you add the MIT License somewhere in the website to ensure that you are using this legally.
+
+**Cloudflare for security**
+https://www.cloudflare.com/
