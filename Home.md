@@ -16,3 +16,6 @@ Make sure you add the MIT License somewhere in the website to ensure that you ar
 
 **Cloudflare for security**
 https://www.cloudflare.com/
+
+**Colour Palette**
+![](https://coolors.co/export/pdf/454545-635462-6f7270-f4f3f7-b8a4b7)
